@@ -1,5 +1,5 @@
 <div align="center">
-<img src="https://avatars.githubusercontent.com/u/369794164?v=4" width="144" alt="RiceCraft.RS logo">
+<img src="https://raw.githubusercontent.com/RiceCraft-RS/.github/main/ricecraftlogo.png" width="750" alt="RiceCraft.RS logo">
 
 # RiceCraft.RS
 
